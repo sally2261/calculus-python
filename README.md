@@ -1,7 +1,7 @@
-# mat301-calculus-python
-MAT 301 (Analytic Geometry and Calculus I) Python labs and notebooks using SymPy, NumPy, and Matplotlib.
+# mcalculus-python
+Analytic Geometry and Calculus I Python labs and notebooks using SymPy, NumPy, and Matplotlib.
 ## Course & Topic
-MAT 301 (Analytic Geometry and Calculus I) Python labs and notebooks covering symbolic and numerical computing with **NumPy**, **SymPy**, and **Matplotlib**.
+Analytic Geometry and Calculus I Python labs and notebooks covering symbolic and numerical computing with **NumPy**, **SymPy**, and **Matplotlib**.
 ## How to Run
 1. Open any `.ipynb` notebook in **Google Colab**.
 2. Run the cells sequentially from top to bottom so libraries and variables initialize in order.
