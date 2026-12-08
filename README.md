@@ -1,4 +1,4 @@
-# mcalculus-python
+# calculus-python
 Analytic Geometry and Calculus I Python labs and notebooks using SymPy, NumPy, and Matplotlib.
 ## Course & Topic
 Analytic Geometry and Calculus I Python labs and notebooks covering symbolic and numerical computing with **NumPy**, **SymPy**, and **Matplotlib**.
