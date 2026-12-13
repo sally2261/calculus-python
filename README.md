@@ -1,5 +1,5 @@
 # calculus-python
-Analytic Geometry and Calculus I Python labs and notebooks using SymPy, NumPy, and Matplotlib.
+BMCC MAT301, Analytic Geometry and Calculus I Python labs and notebooks using SymPy, NumPy, and Matplotlib. (Instructor: [Ivan Retamoso](https://openlab.bmcc.cuny.edu/calculus-mat-301-1800-fall-2026/))
 ## Course & Topic
 Analytic Geometry and Calculus I Python labs and notebooks covering symbolic and numerical computing with **NumPy**, **SymPy**, and **Matplotlib**.
 ## How to Run
